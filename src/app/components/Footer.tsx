@@ -14,7 +14,7 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
           {/* Company Info */}
           <div>
-            <h3 className="text-2xl font-bold mb-4">МеталлСтрой</h3>
+            <h3 className="text-2xl font-bold mb-4">Тимофей и компания</h3>
             <p className="text-gray-400 mb-4">
               Профессиональное производство металлоконструкций, сварка и промышленные решения для бизнеса и подрядчиков.
             </p>
@@ -93,8 +93,8 @@ export function Footer() {
             <ul className="space-y-3 text-gray-400">
               <li className="flex items-start">
                 <Phone className="h-5 w-5 mr-2 mt-0.5 flex-shrink-0" />
-                <a href="tel:+74951234567" className="hover:text-white transition">
-                  +7 (495) 123-45-67
+                <a href="tel:+79886687408" className="hover:text-white transition">
+                  +7 988 668-74-08
                 </a>
               </li>
               <li className="flex items-start">
@@ -116,7 +116,7 @@ export function Footer() {
         </div>
 
         <div className="border-t border-gray-800 mt-12 pt-8 text-center text-gray-400 text-sm">
-          <p>&copy; {new Date().getFullYear()} МеталлСтрой. Все права защищены. Профессиональное производство металлоконструкций и сварочные работы.</p>
+          <p>&copy; {new Date().getFullYear()} Тимофей и компания. Все права защищены. Профессиональное производство металлоконструкций и сварочные работы.</p>
         </div>
       </div>
     </footer>

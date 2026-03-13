@@ -48,8 +48,8 @@ export function Contact() {
                   <Phone className="h-5 w-5 text-gray-900 mt-1 mr-3 flex-shrink-0" />
                   <div>
                     <div className="font-semibold text-gray-900">Телефон</div>
-                    <a href="tel:+74951234567" className="text-gray-600 hover:text-gray-900">
-                      +7 (495) 123-45-67
+                    <a href="tel:+79886687408" className="text-gray-600 hover:text-gray-900">
+                      +7 988 668-74-08
                     </a>
                   </div>
                 </div>
@@ -82,7 +82,7 @@ export function Contact() {
               <h3 className="text-xl font-bold text-gray-900 mb-4">Быстрая связь</h3>
               <div className="flex flex-col gap-3">
                 <a 
-                  href="https://wa.me/74951234567" 
+                  href="https://wa.me/79886687408" 
                   target="_blank" 
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center bg-green-600 text-white px-6 py-3 hover:bg-green-700 transition"
@@ -91,7 +91,7 @@ export function Contact() {
                   WhatsApp
                 </a>
                 <a 
-                  href="https://t.me/metallstroy" 
+                  href="https://t.me/Timofei1605" 
                   target="_blank" 
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center bg-blue-600 text-white px-6 py-3 hover:bg-blue-700 transition"
