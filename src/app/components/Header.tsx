@@ -19,7 +19,7 @@ export function Header() {
           {/* Logo */}
           <div className="flex items-center">
             <div className="flex flex-col">
-              <span className="text-xl lg:text-2xl font-bold text-gray-900">Тимофей и компания</span>
+              <span className="text-xl lg:text-2xl font-bold text-gray-900">Тимофей и Ко</span>
               <span className="text-xs text-gray-600 hidden sm:block">Профессиональное производство</span>
             </div>
           </div>

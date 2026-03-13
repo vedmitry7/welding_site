@@ -58,8 +58,8 @@ export function Contact() {
                   <Mail className="h-5 w-5 text-gray-900 mt-1 mr-3 flex-shrink-0" />
                   <div>
                     <div className="font-semibold text-gray-900">Email</div>
-                    <a href="mailto:zakaz@metallstroy.ru" className="text-gray-600 hover:text-gray-900">
-                      zakaz@metallstroy.ru
+                    <a href="mailto:timofey@timofeyko.ru" className="text-gray-600 hover:text-gray-900">
+                      timofey@timofeyko.ru
                     </a>
                   </div>
                 </div>
@@ -69,9 +69,7 @@ export function Contact() {
                   <div>
                     <div className="font-semibold text-gray-900">Адрес</div>
                     <div className="text-gray-600">
-                      Промышленная зона<br />
-                      ул. Металлургов, 123<br />
-                      Москва, 123456
+                      Краснодар
                     </div>
                   </div>
                 </div>
