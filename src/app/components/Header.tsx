@@ -19,7 +19,7 @@ export function Header() {
           {/* Logo */}
           <div className="flex items-center">
             <div className="flex flex-col">
-              <span className="text-xl lg:text-2xl font-bold text-gray-900">МеталлСтрой</span>
+              <span className="text-xl lg:text-2xl font-bold text-gray-900">Тимофей и Ко</span>
               <span className="text-xs text-gray-600 hidden sm:block">Профессиональное производство</span>
             </div>
           </div>
@@ -60,9 +60,9 @@ export function Header() {
 
           {/* Contact Info - Desktop */}
           <div className="hidden lg:flex items-center space-x-4">
-            <a href="tel:+1234567890" className="flex items-center text-gray-700 hover:text-gray-900">
+            <a href="tel:+79886687408" className="flex items-center text-gray-700 hover:text-gray-900">
               <Phone className="h-4 w-4 mr-2" />
-              <span>+7 (495) 123-45-67</span>
+              <span>+7 988 668-74-08</span>
             </a>
             <button 
               onClick={() => scrollToSection('contact')}
@@ -117,9 +117,9 @@ export function Header() {
               Контакты
             </button>
             <div className="pt-4 border-t border-gray-200">
-              <a href="tel:+1234567890" className="flex items-center py-2 text-gray-700">
+              <a href="tel:+79886687408" className="flex items-center py-2 text-gray-700">
                 <Phone className="h-4 w-4 mr-2" />
-                <span>+7 (495) 123-45-67</span>
+                <span>+7 988 668-74-08</span>
               </a>
             </div>
           </nav>
